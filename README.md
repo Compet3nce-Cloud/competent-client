@@ -9,7 +9,7 @@ For another Minecraft version: [Competent Client for 1.21.11](https://github.com
 ## Install
 1. Make a Fabric profile for Minecraft 26.2 with [Fabric API](https://modrinth.com/mod/fabric-api) in it.
 2. Put `competent-client-<version>.jar` into the profile's `mods` folder. Take out an older Competent Client jar first.
-3. Start the game. The first start downloads the Black Hole theme (51 MB, once).
+3. Start the game.
 
 ## Updates
 From 1.0.0 on the client updates itself. It looks here for a new version in the main menu, downloads it, shows what is new and installs it when you close the game. **Settings > General > Updates** turns this off.
