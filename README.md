@@ -2,7 +2,7 @@
 
 A Fabric client mod for Minecraft Java 26.2: HUD, menus, themes, performance settings and more.
 
-**[Download the newest version](https://github.com/Compet3nce-Cloud/competent-client/releases/latest)** · [What changed](CHANGELOG.md)
+**[Download the newest version](https://github.com/Compet3nce-Cloud/competent-client-26.2/releases/latest)** · [What changed](CHANGELOG.md)
 
 For another Minecraft version: [Competent Client for 1.21.11](https://github.com/Compet3nce-Cloud/competent-client-1.21.11)
 
